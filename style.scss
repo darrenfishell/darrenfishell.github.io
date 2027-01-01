@@ -386,7 +386,20 @@ nav {
   }
 
   .comments {
-    margin-top: 10px;
+    // Disqus is set to a light color scheme, and its iframe is transparent.
+    // A light panel keeps the default dark text readable on this dark page.
+    margin: 2.25rem auto 0.5rem !important;
+    max-width: 740px;
+    padding: 1.15rem 1.15rem 0.45rem;
+    background: #fff;
+    color: #2a2a2a;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.28);
+
+    iframe {
+      display: block;
+      background: #fff;
+    }
   }
 
   .read-more {
