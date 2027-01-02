@@ -1,25 +1,31 @@
-
 //
 // VARIABLES
 //
 
-// Colors
-$blue: #4183C4;
-
-// Grays
-$black: #000;
-$darkerGray: #222;
-$darkGray: #333;
-$gray: #666;
-$lightGray: #eee;
+$paper: #e7ecef;
+$surface: #f6f8f9;
+$ink: #172026;
+$muted: #4d5b66;
+$line: #c5d0d6;
+$accent: #0c5c68;
+$accentDark: #084850;
 $white: #fff;
+$black: #000;
 
-// Font stacks
-$helvetica: Helvetica, Arial, sans-serif;
-$helveticaNeue: "Helvetica Neue", Helvetica, Arial, sans-serif;
-$georgia: Georgia, serif;
+$sans: "IBM Plex Sans", "Segoe UI", sans-serif;
+$serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+$mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
 
-// Mobile breakpoints
+// Legacy aliases used by older rules
+$helvetica: $sans;
+$helveticaNeue: $sans;
+$georgia: $serif;
+$blue: $accent;
+$gray: $muted;
+$lightGray: $paper;
+$darkGray: $ink;
+$darkerGray: $ink;
+
 @mixin mobile {
   @media screen and (max-width: 640px) {
     @content;
